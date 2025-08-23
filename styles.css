@@ -1,9 +1,15 @@
+
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Play', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    color: black;
 }
+
 
 .layout{
     display: grid;
@@ -36,8 +42,8 @@ img{
 }
 
 .nav{
-    grid-area: nav;
     background-color: rgb(255, 255, 255);
+
 }
 
 nav ul{
@@ -47,6 +53,7 @@ nav ul{
 
 nav ul li{
     margin: 20px 0;
+    margin-left: 20px;
 }
 
 .main{
@@ -62,14 +69,15 @@ nav ul li{
 }
 
 .product-card{
-    width: 50 px;
-    height: 50 px;
+    width: 200 px;
+    height: 200 px;
+
     text-align: center;
     background-color: rgb(255, 255, 255);
     text-decoration: none; 
-    margin: 5px 15PX 10PX;
+    margin: 30px 20PX 20PX;
     border: 1px solid black;
-    border-radius: 1px;
+    border-radius: 8px;
 
     
 }
